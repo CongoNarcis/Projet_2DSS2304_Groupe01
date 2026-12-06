@@ -1,0 +1,13 @@
+patient_id,sex,year_of_birth,commune,region
+P001,F,1988,Koulouba,Centre
+P002,M,1975,Koulouba,Centre
+P003,F,2002,Koulouba,Centre
+P004,M,1990,Fada,Est
+P005,F,1968,Fada,Est
+P006,M,2010,Fada,Est
+P007,F,1982,Bobo,Hauts-Bassins
+P008,M,1959,Bobo,Hauts-Bassins
+P009,F,2015,Bobo,Hauts-Bassins
+P010,M,1970,Dori,Sahel
+P011,F,1995,Dori,Sahel
+P012,M,1985,Dori,Sahel

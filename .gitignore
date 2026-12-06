@@ -1,0 +1,34 @@
+# Environnement virtuel Python
+.venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Fichiers temporaires Jupyter
+.ipynb_checkpoints/
+
+# Fichiers système Windows
+Thumbs.db
+Desktop.ini
+
+# Fichiers temporaires DuckDB
+*.duckdb.wal
+*.duckdb.tmp
+
+# Ancienne base archivée
+entrepot_sante_ancienne.duckdb
+
+# Fichiers temporaires et journaux
+*.log
+*.tmp
+
+# Fichiers de configuration locale
+.env
+
+# Synchronisation locale
+.colabsync/
+
+# Configuration locale de VS Code
+.vscode/

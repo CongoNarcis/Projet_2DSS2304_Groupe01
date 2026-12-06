@@ -1,0 +1,5 @@
+structure_id,structure_name,structure_type,district,region,opening_date
+S001,Centre Hospitalier Koulouba,CHU,Kadiogo,Centre,2018-01-15
+S002,Hopital Regional de l Est,CHR,Gourma,Est,2019-06-01
+S003,CMU de Bobo,CMU,Houet,Hauts-Bassins,2020-02-10
+S004,Centre Medical Dori,CM,Centre-Nord,Sahel,2021-09-20

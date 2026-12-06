@@ -1,0 +1,7 @@
+﻿table,anomalie,traitement,statut
+approvisionnements,Doublon exact A012,Suppression du doublon,Corrigé
+dispensations,Doublon exact D019,Suppression du doublon,Corrigé
+dispensations,Prix unitaire manquant pour D012,"Imputation à 80, prix de référence de M002",Corrigé
+dispensations,Dispensation D007 annulée,Exclusion de la table de faits,Traitée
+approvisionnements,Approvisionnement A007 partiel,Conservation sans calcul du taux de réception,Documenté
+Toutes les tables,Intégrité référentielle,Vérification des clés étrangères,Conforme

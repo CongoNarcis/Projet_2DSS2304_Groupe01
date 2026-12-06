@@ -1,0 +1,14 @@
+approvisionnement_id,date_reception,structure_id,medicament_id,fournisseur,quantite_recue,cout_unitaire,statut
+A001,2025-01-02,S001,M001,Pharmadis,500,20,recu
+A002,2025-01-02,S001,M003,Pharmadis,300,125,recu
+A003,2025-01-15,S002,M002,SantePlus,200,70,recu
+A004,2025-02-01,S003,M001,Medilog,400,20,recu
+A005,2025-02-03,S004,M004,Medilog,150,50,recu
+A006,2025-02-10,S001,M005,Pharmadis,200,35,recu
+A007,2025-03-05,S002,M003,SantePlus,180,125,partiel
+A008,2025-03-10,S003,M006,Medilog,50,3200,recu
+A009,2025-04-01,S004,M002,SantePlus,200,70,recu
+A010,2025-04-15,S001,M004,Pharmadis,300,50,recu
+A011,2025-05-02,S003,M005,Medilog,180,35,recu
+A012,2025-06-01,S004,M001,SantePlus,250,20,recu
+A012,2025-06-01,S004,M001,SantePlus,250,20,recu

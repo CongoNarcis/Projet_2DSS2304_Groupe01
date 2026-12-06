@@ -1,0 +1,7 @@
+medicament_id,libelle,categorie,unite,prix_reference
+M001,Paracetamol 500mg,Antalgique,comprime,25
+M002,Amoxicilline 500mg,Antibiotique,gelule,80
+M003,Artemether Lumefantrine,Antipaludique,comprime,150
+M004,ORS,SRO,sachet,60
+M005,Metformine 500mg,Antidiabetique,comprime,45
+M006,Insuline NPH,Antidiabetique,flacon,3500
